@@ -16,7 +16,7 @@
     <properties>
         <java.version>17</java.version>
         <maven-enforcer-plugin.version>3.6.3</maven-enforcer-plugin.version>
-        <spotless-maven-plugin.version>3.6.0</spotless-maven-plugin.version>
+        <spotless-maven-plugin.version>3.7.0</spotless-maven-plugin.version>
     </properties>
     <dependencies>
         <dependency>
