@@ -96,7 +96,7 @@ jobs:
 
       - name: Cache OWASP Dependency-Check data
         if: steps.nvd_api_key.outputs.available == 'true'
-        uses: actions/cache@v5
+        uses: actions/cache@v6
         with:
           path: ~/.m2/repository/org/owasp/dependency-check-data
           key: dependency-check-data-${{ runner.os }}-${{ steps.dependency-check-cache.outputs.week }}
